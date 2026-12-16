@@ -34,7 +34,7 @@
   "crons": [
     {
       "path": "/api/ingest/scheduled-sweep",
-      "schedule": "0 * * * *"
+      "schedule": "0 0 * * *"
     }
   ]
 }
