@@ -4,7 +4,7 @@
  * active drift alerts, and cryptographic hash-chain audit verification.
  */
 
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ShieldCheck, AlertTriangle, Lock, RefreshCw, Download, CheckCircle2 } from 'lucide-react';
 import { computeRecordHash, verifyHashChain } from './lib/hashChain';
 import { isSupabaseConfigured, supabase } from './lib/supabaseClient';
